@@ -1,0 +1,27 @@
+{
+    "name": "MeteoApp - Tiempo y Clima",
+    "short_name": "MeteoApp",
+    "description": "Consulta el tiempo y pronóstico meteorológico de cualquier ciudad del mundo",
+    "start_url": ".",
+    "scope": ".",
+    "display": "standalone",
+    "background_color": "#1565C0",
+    "theme_color": "#1565C0",
+    "orientation": "portrait-primary",
+    "lang": "es",
+    "categories": ["weather", "utilities"],
+    "icons": [
+        {
+            "src": "icons/icon-192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "icons/icon-512.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
