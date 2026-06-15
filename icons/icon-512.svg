@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Fondo azul redondeado -->
+  <rect width="512" height="512" rx="100" fill="#1565C0"/>
+
+  <!-- Sol -->
+  <circle cx="220" cy="186" r="64" fill="#FDD835"/>
+
+  <!-- Rayos del sol -->
+  <g stroke="#FDD835" stroke-width="14" stroke-linecap="round">
+    <line x1="220" y1="80"  x2="220" y2="52"/>
+    <line x1="220" y1="292" x2="220" y2="320"/>
+    <line x1="326" y1="186" x2="354" y2="186"/>
+    <line x1="84"  y1="186" x2="112" y2="186"/>
+    <line x1="295" y1="111" x2="315" y2="91"/>
+    <line x1="120" y1="261" x2="140" y2="281"/>
+    <line x1="295" y1="261" x2="315" y2="281"/>
+    <line x1="120" y1="111" x2="140" y2="91"/>
+  </g>
+
+  <!-- Nube: capas superpuestas para efecto 3D -->
+  <ellipse cx="294" cy="346" rx="124" ry="70"  fill="white"/>
+  <ellipse cx="218" cy="326" rx="92"  ry="80" fill="white"/>
+  <ellipse cx="218" cy="326" rx="92"  ry="80"  fill="white"/>
+  <ellipse cx="366" cy="362" rx="80"  ry="58"  fill="white"/>
+  <ellipse cx="160" cy="354" rx="68"  ry="50"  fill="white"/>
+</svg>

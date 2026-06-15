@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- Fondo azul redondeado -->
+  <rect width="192" height="192" rx="40" fill="#1565C0"/>
+
+  <!-- Sol -->
+  <circle cx="82" cy="70" r="24" fill="#FDD835"/>
+
+  <!-- Rayos del sol -->
+  <g stroke="#FDD835" stroke-width="5" stroke-linecap="round">
+    <line x1="82" y1="30" x2="82" y2="20"/>
+    <line x1="82" y1="110" x2="82" y2="120"/>
+    <line x1="122" y1="70" x2="132" y2="70"/>
+    <line x1="32"  y1="70" x2="42"  y2="70"/>
+    <line x1="110" y1="42" x2="118" y2="34"/>
+    <line x1="46"  y1="98" x2="54"  y2="106"/>
+    <line x1="110" y1="98" x2="118" y2="106"/>
+    <line x1="46"  y1="42" x2="54"  y2="34"/>
+  </g>
+
+  <!-- Nube principal -->
+  <ellipse cx="110" cy="130" rx="46" ry="26" fill="white"/>
+  <!-- Parte izquierda de la nube -->
+  <ellipse cx="82"  cy="122" rx="34" ry="30" fill="white"/>
+  <!-- Parte derecha de la nube -->
+  <ellipse cx="136" cy="136" rx="30" ry="22" fill="white"/>
+</svg>
