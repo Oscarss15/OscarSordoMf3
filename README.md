@@ -1,5 +1,8 @@
 # MeteoApp 🌤️
 
+🔗 **Repositorio:** https://github.com/Oscarss15/OscarSordoMf3  
+🌐 **Aplicación en vivo:** https://oscarss15.github.io/OscarSordoMf3/
+
 Aplicación web progresiva (PWA) de pronóstico meteorológico desarrollada para la Prueba Práctica **MF0493_3** del módulo de Desarrollo Web.
 
 ## Descripción
